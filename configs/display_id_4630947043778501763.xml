@@ -2,20 +2,8 @@
 <displayConfiguration>
     <screenBrightnessMap>
         <point>
-            <value>0.00219780</value>
+            <value>0.02564103</value>
             <nits>2.0</nits>
-        </point>
-        <point>
-            <value>0.00934538</value>
-            <nits>7.0</nits>
-        </point>
-        <point>
-            <value>0.01363393</value>
-            <nits>10.0</nits>
-        </point>
-        <point>
-            <value>0.01649296</value>
-            <nits>12.0</nits>
         </point>
         <point>
             <value>0.03364715</value>
@@ -55,10 +43,10 @@
     <minimumHdrPercentOfScreen>0.1</minimumHdrPercentOfScreen>
     <minimumLux>6500</minimumLux>
     <timing>
-        <timeWindowSecs>0</timeWindowSecs>  // Window in which we restrict HBM.
-        <timeMaxSecs>0</timeMaxSecs>         // Maximum time of HBM allowed in that window.
-        <timeMinSecs>0</timeMinSecs>          // Minimum time remaining required to switch
-    </timing>                                //   HBM on for.
+        <timeWindowSecs>0</timeWindowSecs>
+        <timeMaxSecs>0</timeMaxSecs>
+        <timeMinSecs>0</timeMinSecs>
+    </timing>
     <thermalStatusLimit>critical</thermalStatusLimit>
     <allowInLowPowerMode>true</allowInLowPowerMode>
     <sdrHdrRatioMap>
@@ -76,10 +64,10 @@
         </point>
     </sdrHdrRatioMap>
     </highBrightnessMode>
-    <screenBrightnessRampFastDecrease>0.06</screenBrightnessRampFastDecrease>
-    <screenBrightnessRampFastIncrease>0.06</screenBrightnessRampFastIncrease>
-    <screenBrightnessRampSlowDecrease>0.04</screenBrightnessRampSlowDecrease>
-    <screenBrightnessRampSlowIncrease>0.04</screenBrightnessRampSlowIncrease>
-    <screenBrightnessRampIncreaseMaxMillis>3000</screenBrightnessRampIncreaseMaxMillis>
-    <screenBrightnessRampDecreaseMaxMillis>3000</screenBrightnessRampDecreaseMaxMillis>
+    <screenBrightnessRampFastDecrease>0.5</screenBrightnessRampFastDecrease>
+    <screenBrightnessRampFastIncrease>1.0</screenBrightnessRampFastIncrease>
+    <screenBrightnessRampSlowDecrease>0.25</screenBrightnessRampSlowDecrease>
+    <screenBrightnessRampSlowIncrease>0.5</screenBrightnessRampSlowIncrease>
+    <screenBrightnessRampIncreaseMaxMillis>200</screenBrightnessRampIncreaseMaxMillis>
+    <screenBrightnessRampDecreaseMaxMillis>300</screenBrightnessRampDecreaseMaxMillis>
 </displayConfiguration>
