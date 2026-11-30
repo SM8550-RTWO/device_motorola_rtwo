@@ -12,6 +12,9 @@ include device/motorola/sm8550-common/BoardConfigCommon.mk
 TARGET_BOOTLOADER_BOARD_NAME := rtwo
 
 # Display
+# Display
+TARGET_HAS_WIDE_COLOR_DISPLAY := true
+TARGET_HAS_HDR_DISPLAY := true
 TARGET_SCREEN_DENSITY := 400
 
 # Kernel
